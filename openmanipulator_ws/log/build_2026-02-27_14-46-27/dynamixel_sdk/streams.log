@@ -1,0 +1,70 @@
+[0.010s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/DynamixelSDK/dynamixel_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk
+[0.067s] -- The C compiler identification is GNU 11.4.0
+[0.124s] -- The CXX compiler identification is GNU 11.4.0
+[0.130s] -- Detecting C compiler ABI info
+[0.178s] -- Detecting C compiler ABI info - done
+[0.183s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.183s] -- Detecting C compile features
+[0.183s] -- Detecting C compile features - done
+[0.185s] -- Detecting CXX compiler ABI info
+[0.236s] -- Detecting CXX compiler ABI info - done
+[0.241s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.242s] -- Detecting CXX compile features
+[0.242s] -- Detecting CXX compile features - done
+[0.243s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.365s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.410s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.488s] -- Configuring done
+[0.493s] -- Generating done
+[0.495s] -- Build files have been written to: /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk
+[0.498s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/DynamixelSDK/dynamixel_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk
+[0.499s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk -- -j24 -l24
+[0.531s] [ 30%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/group_sync_write.cpp.o[0m
+[0.531s] [ 30%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/group_sync_read.cpp.o[0m
+[0.531s] [ 30%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/packet_handler.cpp.o[0m
+[0.531s] [ 40%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/port_handler_linux.cpp.o[0m
+[0.532s] [ 60%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/protocol1_packet_handler.cpp.o[0m
+[0.532s] [ 60%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/protocol2_packet_handler.cpp.o[0m
+[0.532s] [ 70%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/group_bulk_read.cpp.o[0m
+[0.532s] [ 80%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/port_handler.cpp.o[0m
+[0.533s] [ 90%] [32mBuilding CXX object CMakeFiles/dynamixel_sdk.dir/src/dynamixel_sdk/group_bulk_write.cpp.o[0m
+[0.913s] [100%] [32m[1mLinking CXX shared library libdynamixel_sdk.so[0m
+[0.971s] [100%] Built target dynamixel_sdk
+[0.979s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk -- -j24 -l24
+[0.981s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk
+[0.986s] -- Install configuration: ""
+[0.986s] -- Execute custom install script
+[0.987s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/dynamixel_sdk.h
+[0.996s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_bulk_read.h
+[1.001s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_bulk_write.h
+[1.006s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_sync_read.h
+[1.012s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/group_sync_write.h
+[1.018s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/packet_handler.h
+[1.024s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler.h
+[1.030s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_arduino.h
+[1.038s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_linux.h
+[1.043s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_mac.h
+[1.049s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/port_handler_windows.h
+[1.057s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/protocol1_packet_handler.h
+[1.062s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/include//dynamixel_sdk/protocol2_packet_handler.h
+[1.067s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/lib/libdynamixel_sdk.so
+[1.073s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/library_path.sh
+[1.078s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/library_path.dsv
+[1.084s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/ament_index/resource_index/package_run_dependencies/dynamixel_sdk
+[1.090s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/ament_index/resource_index/parent_prefix_path/dynamixel_sdk
+[1.095s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/ament_prefix_path.sh
+[1.101s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/ament_prefix_path.dsv
+[1.106s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/path.sh
+[1.110s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/environment/path.dsv
+[1.117s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.bash
+[1.124s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.sh
+[1.130s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.zsh
+[1.136s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/local_setup.dsv
+[1.143s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.dsv
+[1.150s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/ament_index/resource_index/packages/dynamixel_sdk
+[1.155s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.163s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/ament_cmake_export_libraries-extras.cmake
+[1.169s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkConfig.cmake
+[1.175s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake/dynamixel_sdkConfig-version.cmake
+[1.182s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/package.xml
+[1.192s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk

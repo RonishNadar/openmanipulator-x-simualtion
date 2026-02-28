@@ -1,0 +1,15 @@
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/ament_index/resource_index/package_run_dependencies/dynamixel_workbench
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/ament_index/resource_index/parent_prefix_path/dynamixel_workbench
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/environment/ament_prefix_path.sh
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/environment/ament_prefix_path.dsv
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/environment/path.sh
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/environment/path.dsv
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/local_setup.bash
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/local_setup.sh
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/local_setup.zsh
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/local_setup.dsv
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.dsv
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/ament_index/resource_index/packages/dynamixel_workbench
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/cmake/dynamixel_workbenchConfig.cmake
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/cmake/dynamixel_workbenchConfig-version.cmake
+/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_workbench/share/dynamixel_workbench/package.xml

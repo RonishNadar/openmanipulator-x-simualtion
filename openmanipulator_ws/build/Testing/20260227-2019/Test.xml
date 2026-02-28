@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20260227-2019-Experimental"
+	Name="pop-os"
+	Generator="ctest-3.22.1"
+	CompilerName="/usr/bin/c++"
+	CompilerVersion="11.4.0"
+	OSName="Linux"
+	Hostname="pop-os"
+	OSRelease="6.17.9-76061709-generic"
+	OSVersion="#202511241048~1764704751~22.04~b24b425 SMP PREEMPT_DYNAMIC Tue D"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="GenuineIntel"
+	VendorID="Intel Corporation"
+	FamilyID="6"
+	ModelID="191"
+	ProcessorCacheSize="30720"
+	NumberOfLogicalCPU="24"
+	NumberOfPhysicalCPU="16"
+	TotalVirtualMemory="15704"
+	TotalPhysicalMemory="15705"
+	LogicalProcessorsPerPhysical="1"
+	ProcessorClockFrequency="3653.23"
+	>
+	<Testing>
+		<StartDateTime>Feb 27 17:24 EST</StartDateTime>
+		<StartTestTime>1772231065</StartTestTime>
+		<TestList/>
+		<EndDateTime>Feb 27 17:24 EST</EndDateTime>
+		<EndTestTime>1772231065</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

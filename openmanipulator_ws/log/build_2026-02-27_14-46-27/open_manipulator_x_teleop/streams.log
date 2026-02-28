@@ -1,0 +1,69 @@
+[0.006s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:/opt/ros/humble /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/open_manipulator/open_manipulator_x_teleop -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop
+[0.045s] -- The C compiler identification is GNU 11.4.0
+[0.115s] -- The CXX compiler identification is GNU 11.4.0
+[0.124s] -- Detecting C compiler ABI info
+[0.194s] -- Detecting C compiler ABI info - done
+[0.206s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.207s] -- Detecting C compile features
+[0.207s] -- Detecting C compile features - done
+[0.211s] -- Detecting CXX compiler ABI info
+[0.326s] -- Detecting CXX compiler ABI info - done
+[0.337s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.338s] -- Detecting CXX compile features
+[0.338s] -- Detecting CXX compile features - done
+[0.342s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.529s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.592s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.620s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.660s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.664s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.671s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.681s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.694s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.732s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.734s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.809s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.838s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.883s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.893s] -- Looking for pthread.h
+[0.970s] -- Looking for pthread.h - found
+[0.971s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.044s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.045s] -- Found Threads: TRUE  
+[1.085s] -- Found open_manipulator_x_bringup: 3.0.4 (/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup/share/open_manipulator_x_bringup/cmake)
+[1.085s] -- Found open_manipulator_x_moveit_config: 3.0.4 (/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config/share/open_manipulator_x_moveit_config/cmake)
+[1.085s] -- Found open_manipulator_x_description: 3.0.4 (/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description/share/open_manipulator_x_description/cmake)
+[1.086s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.097s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.111s] -- Found control_msgs: 4.8.0 (/opt/ros/humble/share/control_msgs/cmake)
+[1.201s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[1.209s] -- Found rclcpp_action: 16.0.18 (/opt/ros/humble/share/rclcpp_action/cmake)
+[1.295s] -- Configuring done
+[1.304s] -- Generating done
+[1.307s] -- Build files have been written to: /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop
+[1.315s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop' returned '0': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:/opt/ros/humble /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/open_manipulator/open_manipulator_x_teleop -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop
+[1.317s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:/opt/ros/humble /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop -- -j24 -l24
+[1.357s] [ 50%] [32mBuilding CXX object CMakeFiles/open_manipulator_x_teleop.dir/src/open_manipulator_x_teleop.cpp.o[0m
+[6.190s] [100%] [32m[1mLinking CXX executable open_manipulator_x_teleop[0m
+[6.445s] [100%] Built target open_manipulator_x_teleop
+[6.456s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop' returned '0': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:/opt/ros/humble /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop -- -j24 -l24
+[6.457s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:/opt/ros/humble /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop
+[6.464s] -- Install configuration: ""
+[6.464s] -- Execute custom install script
+[6.465s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/lib/open_manipulator_x_teleop/open_manipulator_x_teleop
+[6.471s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/ament_index/resource_index/package_run_dependencies/open_manipulator_x_teleop
+[6.479s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/ament_index/resource_index/parent_prefix_path/open_manipulator_x_teleop
+[6.487s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/environment/ament_prefix_path.sh
+[6.496s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/environment/ament_prefix_path.dsv
+[6.505s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/environment/path.sh
+[6.512s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/environment/path.dsv
+[6.521s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/local_setup.bash
+[6.528s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/local_setup.sh
+[6.535s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/local_setup.zsh
+[6.542s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/local_setup.dsv
+[6.550s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/package.dsv
+[6.557s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/ament_index/resource_index/packages/open_manipulator_x_teleop
+[6.565s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/cmake/open_manipulator_x_teleopConfig.cmake
+[6.572s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/cmake/open_manipulator_x_teleopConfig-version.cmake
+[6.581s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_teleop/share/open_manipulator_x_teleop/package.xml
+[6.591s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop' returned '0': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_moveit_config:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_bringup:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_description:/opt/ros/humble /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_teleop

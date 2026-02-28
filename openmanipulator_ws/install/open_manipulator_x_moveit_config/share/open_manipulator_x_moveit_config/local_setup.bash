@@ -1,0 +1,1 @@
+/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_moveit_config/ament_cmake_environment_hooks/local_setup.bash

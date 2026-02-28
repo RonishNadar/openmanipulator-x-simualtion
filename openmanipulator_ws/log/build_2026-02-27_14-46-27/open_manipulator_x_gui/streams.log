@@ -1,0 +1,98 @@
+[0.010s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/open_manipulator/open_manipulator_x_gui -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui
+[0.063s] -- The C compiler identification is GNU 11.4.0
+[0.121s] -- The CXX compiler identification is GNU 11.4.0
+[0.127s] -- Detecting C compiler ABI info
+[0.178s] -- Detecting C compiler ABI info - done
+[0.185s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.185s] -- Detecting C compile features
+[0.186s] -- Detecting C compile features - done
+[0.188s] -- Detecting CXX compiler ABI info
+[0.242s] -- Detecting CXX compiler ABI info - done
+[0.247s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.247s] -- Detecting CXX compile features
+[0.247s] -- Detecting CXX compile features - done
+[0.249s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.360s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.405s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.421s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.455s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.458s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.464s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.472s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.483s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.511s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.540s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.543s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.633s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.663s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.695s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.702s] -- Looking for pthread.h
+[0.758s] -- Looking for pthread.h - found
+[0.758s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.811s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.812s] -- Found Threads: TRUE  
+[0.839s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.851s] -- Found moveit_msgs: 2.2.1 (/opt/ros/humble/share/moveit_msgs/cmake)
+[0.934s] -- Found moveit_ros_planning: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning/cmake)
+[0.951s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[1.054s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[1.077s] -- Found parameter_traits: 0.6.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[1.084s] -- Found rclcpp_lifecycle: 16.0.18 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[1.100s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[1.162s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.185s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.185s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.221s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[1.225s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[1.237s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[1.256s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[1.363s] -- Configuring done
+[1.414s] -- Generating done
+[1.419s] -- Build files have been written to: /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui
+[1.430s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/open_manipulator/open_manipulator_x_gui -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui
+[1.431s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui -- -j24 -l24
+[1.475s] [  7%] [34m[1mGenerating ui_main_window.h[0m
+[1.488s] [ 15%] [34m[1mGenerating gui_headers/ui_main_window.h[0m
+[1.496s] [ 15%] Built target copy_ui_header
+[1.510s] [ 23%] [34m[1mAutomatic MOC and UIC for target open_manipulator_x_gui_node[0m
+[1.534s] [ 23%] Built target open_manipulator_x_gui_node_autogen
+[1.541s] [ 30%] [34m[1mGenerating include/open_manipulator_x_gui/moc_qnode.cpp[0m
+[1.542s] [ 38%] [34m[1mGenerating include/open_manipulator_x_gui/moc_main_window.cpp[0m
+[1.559s] [ 46%] [32mBuilding CXX object CMakeFiles/open_manipulator_x_gui_node.dir/src/main_window.cpp.o[0m
+[1.559s] [ 69%] [32mBuilding CXX object CMakeFiles/open_manipulator_x_gui_node.dir/src/qnode.cpp.o[0m
+[1.560s] [ 69%] [32mBuilding CXX object CMakeFiles/open_manipulator_x_gui_node.dir/include/open_manipulator_x_gui/moc_qnode.cpp.o[0m
+[1.560s] [ 69%] [32mBuilding CXX object CMakeFiles/open_manipulator_x_gui_node.dir/include/open_manipulator_x_gui/moc_main_window.cpp.o[0m
+[1.561s] [ 76%] [32mBuilding CXX object CMakeFiles/open_manipulator_x_gui_node.dir/open_manipulator_x_gui_node_autogen/mocs_compilation.cpp.o[0m
+[1.561s] [ 84%] [32mBuilding CXX object CMakeFiles/open_manipulator_x_gui_node.dir/src/main.cpp.o[0m
+[10.387s] [ 92%] [32m[1mLinking CXX executable open_manipulator_x_gui_node[0m
+[11.167s] [100%] Built target open_manipulator_x_gui_node
+[11.177s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui -- -j24 -l24
+[11.178s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui
+[11.182s] -- Install configuration: ""
+[11.182s] -- Execute custom install script
+[11.182s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/lib/open_manipulator_x_gui/open_manipulator_x_gui_node
+[11.187s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/include/open_manipulator_x_gui/main_window.hpp
+[11.194s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/include/open_manipulator_x_gui/qnode.hpp
+[11.201s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/launch/open_manipulator_x_gui.launch.py
+[11.207s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/ui/main_window.ui
+[11.220s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/config/robot_joint_log.csv
+[11.231s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/environment/library_path.sh
+[11.243s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/environment/library_path.dsv
+[11.253s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/ament_index/resource_index/package_run_dependencies/open_manipulator_x_gui
+[11.264s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/ament_index/resource_index/parent_prefix_path/open_manipulator_x_gui
+[11.272s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/environment/ament_prefix_path.sh
+[11.283s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/environment/ament_prefix_path.dsv
+[11.294s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/environment/path.sh
+[11.303s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/environment/path.dsv
+[11.312s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/local_setup.bash
+[11.320s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/local_setup.sh
+[11.331s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/local_setup.zsh
+[11.342s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/local_setup.dsv
+[11.354s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/package.dsv
+[11.364s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/ament_index/resource_index/packages/open_manipulator_x_gui
+[11.374s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/cmake/ament_cmake_export_include_directories-extras.cmake
+[11.386s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/cmake/ament_cmake_export_libraries-extras.cmake
+[11.397s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/cmake/open_manipulator_x_guiConfig.cmake
+[11.408s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/cmake/open_manipulator_x_guiConfig-version.cmake
+[11.419s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/open_manipulator_x_gui/share/open_manipulator_x_gui/package.xml
+[11.433s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/open_manipulator_x_gui

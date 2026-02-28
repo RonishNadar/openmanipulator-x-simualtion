@@ -1,0 +1,74 @@
+[0.011s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/DynamixelSDK/dynamixel_sdk_examples -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples
+[0.062s] -- The C compiler identification is GNU 11.4.0
+[0.111s] -- The CXX compiler identification is GNU 11.4.0
+[0.117s] -- Detecting C compiler ABI info
+[0.182s] -- Detecting C compiler ABI info - done
+[0.187s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.188s] -- Detecting C compile features
+[0.188s] -- Detecting C compile features - done
+[0.190s] -- Detecting CXX compiler ABI info
+[0.261s] -- Detecting CXX compiler ABI info - done
+[0.269s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.269s] -- Detecting CXX compile features
+[0.269s] -- Detecting CXX compile features - done
+[0.271s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.418s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.491s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.516s] -- Found dynamixel_sdk: 3.7.60 (/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/share/dynamixel_sdk/cmake)
+[0.518s] -- Found dynamixel_sdk_custom_interfaces: 3.7.60 (/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/share/dynamixel_sdk_custom_interfaces/cmake)
+[0.548s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.551s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.557s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.566s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.578s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.598s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.626s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.628s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.702s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.724s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.758s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.765s] -- Looking for pthread.h
+[0.834s] -- Looking for pthread.h - found
+[0.834s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.904s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.905s] -- Found Threads: TRUE  
+[0.943s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.027s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.027s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.027s] -- Configured cppcheck include dirs: /home/ronishnadar/ROSProjects/openmanipulator_ws/src/DynamixelSDK/dynamixel_sdk_examples/include
+[1.028s] -- Configured cppcheck exclude dirs and/or files: 
+[1.028s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.028s] -- Configured cpplint exclude dirs and/or files: 
+[1.028s] -- Added test 'lint_cmake' to check CMake code style
+[1.029s] -- Added test 'uncrustify' to check C / C++ code style
+[1.029s] -- Configured uncrustify additional arguments: 
+[1.029s] -- Added test 'xmllint' to check XML markup files
+[1.030s] -- Configuring done
+[1.047s] -- Generating done
+[1.051s] -- Build files have been written to: /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples
+[1.060s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples' returned '0': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/ronishnadar/ROSProjects/openmanipulator_ws/src/DynamixelSDK/dynamixel_sdk_examples -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples
+[1.061s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples -- -j24 -l24
+[1.115s] [ 50%] [32mBuilding CXX object CMakeFiles/read_write_node.dir/src/read_write_node.cpp.o[0m
+[7.024s] [100%] [32m[1mLinking CXX executable read_write_node[0m
+[7.262s] [100%] Built target read_write_node
+[7.270s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples' returned '0': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples -- -j24 -l24
+[7.271s] Invoking command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples
+[7.278s] -- Install configuration: ""
+[7.278s] -- Execute custom install script
+[7.278s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/lib/dynamixel_sdk_examples/read_write_node
+[7.284s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/ament_index/resource_index/package_run_dependencies/dynamixel_sdk_examples
+[7.291s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/ament_index/resource_index/parent_prefix_path/dynamixel_sdk_examples
+[7.297s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/ament_prefix_path.sh
+[7.303s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/ament_prefix_path.dsv
+[7.309s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/path.sh
+[7.316s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/environment/path.dsv
+[7.321s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.bash
+[7.327s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.sh
+[7.334s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.zsh
+[7.341s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/local_setup.dsv
+[7.347s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/package.dsv
+[7.352s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/ament_index/resource_index/packages/dynamixel_sdk_examples
+[7.359s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/cmake/dynamixel_sdk_examplesConfig.cmake
+[7.365s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/cmake/dynamixel_sdk_examplesConfig-version.cmake
+[7.371s] -- Symlinking: /home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_examples/share/dynamixel_sdk_examples/package.xml
+[7.379s] Invoked command in '/home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples' returned '0': AMENT_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk:/opt/ros/humble LD_LIBRARY_PATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/lib:/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/ronishnadar/ROSProjects/openmanipulator_ws/install/dynamixel_sdk_custom_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/ronishnadar/ROSProjects/openmanipulator_ws/build/dynamixel_sdk_examples
